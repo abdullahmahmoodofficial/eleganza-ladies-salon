@@ -1,0 +1,184 @@
+<!doctype html>
+<!--
+  Eleganza Ladies Salon — Website #34 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Book Appointment — Eleganza Ladies Salon, Lahore | #34</title>
+<meta name="description" content="Book your appointment at Eleganza Ladies Salon, Johar Town, Lahore — pick a treatment or package, choose a branch, date and time, and get an instant booking reference with WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Bridal Season Offer</b> — free trial session with every Bridal Elegance package booked this month.</span>
+    <span>Call us: <a href="tel:+923006543210">0300 654 3210</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Eleganza Ladies Salon home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C7 2 4 6.5 4 11c0 3.4 2 5.6 4.2 6.7.6-2.3 1.7-4.2 3.8-4.2 2.2 0 3.3 1.9 3.8 4.2C18 16.6 20 14.4 20 11c0-4.5-3-9-8-9z"/><circle cx="9" cy="19.5" r="1.6"/><circle cx="15" cy="19.5" r="1.6"/></svg>
+      </span>
+      <span><b>Eleganza</b><small>LADIES SALON</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="treatments.html" data-page="treatments">Treatments</a>
+      <a href="packages.html" data-page="packages">Packages</a>
+      <a href="booking.html" data-page="booking" class="active">Booking</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #34</span>
+    <a class="btn btn-primary" href="booking.html">Book Appointment</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="page-hero">
+  <div class="wrap">
+    <span class="chip">Book Appointment</span>
+    <h1>Your chair is waiting — book in under a minute.</h1>
+    <p class="lead">Pick a treatment or package, choose your branch, date and time — the cost updates live, and you get an instant booking reference with WhatsApp confirmation. Pay at the salon after your visit.</p>
+  </div>
+</div>
+
+<section class="block" style="padding-top:36px">
+  <div class="wrap">
+    <div class="book-grid">
+      <div class="panel">
+        <h3>Book your appointment</h3>
+        <p class="sub">No advance payment needed. We call you to confirm within 30 minutes during opening hours.</p>
+        <form id="bookForm">
+          <div class="f-grid">
+            <div class="full">
+              <label class="fl">1 · Choose a treatment</label>
+              <div class="pet-pick" id="treatPick">
+                <button type="button" data-name="Haircut &amp; Styling" data-fee="2500">Haircut &amp; Styling · Rs. 2,500</button>
+                <button type="button" data-name="Hair Spa &amp; Deep Conditioning" data-fee="3000">Hair Spa · Rs. 3,000</button>
+                <button type="button" data-name="Keratin Treatment" data-fee="12000">Keratin · Rs. 12,000</button>
+                <button type="button" data-name="Signature Facial" data-fee="5000" class="active">Signature Facial · Rs. 5,000</button>
+                <button type="button" data-name="HydraGlow Facial" data-fee="8000">HydraGlow Facial · Rs. 8,000</button>
+                <button type="button" data-name="Eyebrow Threading" data-fee="500">Threading · Rs. 500</button>
+                <button type="button" data-name="Full Body Waxing" data-fee="4500">Full Body Waxing · Rs. 4,500</button>
+                <button type="button" data-name="Manicure &amp; Pedicure" data-fee="3500">Mani-Pedi · Rs. 3,500</button>
+                <button type="button" data-name="Bridal Makeup" data-fee="25000">Bridal Makeup · Rs. 25,000</button>
+              </div>
+            </div>
+            <div class="full">
+              <label class="fl">…or choose a package instead</label>
+              <div class="pet-pick" id="pkgPick">
+                <button type="button" data-name="Glow Essentials" data-fee="8000">Glow Essentials · Rs. 8,000</button>
+                <button type="button" data-name="Royal Pamper" data-fee="15000">Royal Pamper · Rs. 15,000</button>
+                <button type="button" data-name="Bridal Elegance" data-fee="45000">Bridal Elegance · Rs. 45,000</button>
+              </div>
+            </div>
+            <div class="full">
+              <label class="fl">2 · Choose your branch</label>
+              <div class="pet-pick" id="branchPick">
+                <button type="button" data-branch="Johar Town (Main)" class="active">Johar Town (Main)</button>
+                <button type="button" data-branch="DHA Phase 5">DHA Phase 5</button>
+                <button type="button" data-branch="Gulberg III">Gulberg III</button>
+              </div>
+            </div>
+            <div>
+              <label class="fl" for="bookDate">3 · Date</label>
+              <input type="date" id="bookDate" />
+            </div>
+            <div>
+              <label class="fl" for="bookTime">4 · Time</label>
+              <select id="bookTime">
+                <option value="">Select a time</option>
+                <option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+                <option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option>
+                <option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option>
+                <option>7:00 PM</option><option>8:00 PM</option>
+              </select>
+            </div>
+            <div class="full">
+              <label class="fl">Add a little extra (optional)</label>
+              <div class="pet-pick" id="addonPick">
+                <button type="button" data-addon="massage">Head Massage · +Rs. 1,000</button>
+                <button type="button" data-addon="blowdry">Blow-Dry Finish · +Rs. 1,500</button>
+                <button type="button" data-addon="lashes">Lash Extensions · +Rs. 2,000</button>
+              </div>
+            </div>
+            <div>
+              <label class="fl" for="custName">Your name</label>
+              <input type="text" id="custName" placeholder="e.g. Ayesha Khan" autocomplete="name" />
+            </div>
+            <div>
+              <label class="fl" for="phone">Mobile number</label>
+              <input type="tel" id="phone" placeholder="03XX XXXXXXX" autocomplete="tel" />
+            </div>
+            <div class="full">
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Confirm Booking →</button>
+            </div>
+          </div>
+        </form>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:16px;text-align:center"><a class="btn btn-ghost" id="waLink" href="#" target="_blank" rel="noopener">💬 Confirm on WhatsApp</a></p>
+      </div>
+      <div>
+        <div class="summary">
+          <h3>Your booking summary</h3>
+          <div class="sum-row"><span>Treatment / Package</span><b id="sumTreat">Signature Facial · Rs. 5,000</b></div>
+          <div class="sum-row"><span>Branch</span><b id="sumBranch">Johar Town (Main)</b></div>
+          <div class="sum-row"><span>Date &amp; Time</span><b id="sumDate">Select a date</b></div>
+          <div class="sum-row"><span>Add-ons</span><b id="sumAddons">None</b></div>
+          <div class="sum-total"><span>Estimated total</span><span id="sumTotal">Rs. 5,000</span></div>
+          <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Pay at the salon after your visit — cash, card, JazzCash or EasyPaisa. Free cancellation up to 2 hours before your appointment.</p>
+        </div>
+        <div class="panel" style="margin-top:18px">
+          <h3>Good to know</h3>
+          <p class="sub">A few things before your visit.</p>
+          <ul class="check-list" style="margin:0">
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4"><path d="M4 12.5 10 18 20 6"/></svg></span><span><b>Arrive 10 minutes early</b> — your chair is held for 15 minutes past your slot.</span></li>
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4"><path d="M4 12.5 10 18 20 6"/></svg></span><span><b>Bridal bookings</b> — please book at least 2 weeks ahead for your trial and big day.</span></li>
+            <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4"><path d="M4 12.5 10 18 20 6"/></svg></span><span><b>Skin sensitivity?</b> Tell us when you book — we patch-test all colour and keratin products.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Eleganza Ladies Salon</h4>
+        <p>Hair, skin, nails and bridal beauty in Lahore. Where beauty meets elegance, every single visit.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Bookings:</b><br /><a href="tel:+923006543210" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 654 3210</a></p>
+      </div>
+      <div><h4>Treatments</h4>
+        <a href="treatments.html">Hair Spa &amp; Keratin</a><a href="treatments.html">Facials &amp; Skin Care</a><a href="treatments.html">Manicure &amp; Pedicure</a><a href="treatments.html">Bridal Makeup</a><a href="packages.html">Salon Packages</a>
+      </div>
+      <div><h4>Salon</h4>
+        <a href="about.html">Meet Our Stylists</a><a href="booking.html">Book Appointment</a><a href="contact.html">Hours &amp; Location</a><a href="contact.html">Send an Inquiry</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923006543210">0300 654 3210</a><a href="mailto:hello@eleganzasalon.pk">hello@eleganzasalon.pk</a><a href="contact.html">Main Boulevard, Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Eleganza Ladies Salon. All rights reserved.</span>
+      <span>Website #34 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
